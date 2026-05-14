@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Amazon Clone</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="navbar">
+
+            <div class="logo">
+                <h2>amazon</h2>
+            </div>
+
+            <div class="location">
+                <p>Deliver to</p>
+                <h4>India</h4>
+            </div>
+
+            <div class="search-box">
+                <select>
+                    <option>All</option>
+                </select>
+
+                <input type="text" id="searchInput" placeholder="Search Amazon">
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <div class="nav-links">
+                <div>
+                    <p>Hello, Sign in</p>
+                    <h4>Account</h4>
+                </div>
+
+                <div>
+                    <p>Returns</p>
+                    <h4>& Orders</h4>
+                </div>
+
+                <div class="cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cart (<span id="cartCount">0</span>)
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to Amazon </h1>
+            <p>Shop Electronics, Fashion, Gadgets and more..</p>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products-section">
+
+        <h2>Featured Products</h2>
+
+        <div class="products-container" id="productsContainer">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800"
+                alt="Phone">
+
+                <h3>Smart Phone</h3>
+
+                <p class="price">₹24,999</p>
+
+                <button class="addCartBtn">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/18105/pexels-photo.jpg"
+                alt="Laptop">
+                <h3>Laptop</h3>
+
+                <p class="price">₹54,999</p>
+
+                <button class="addCartBtn">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800"
+                alt="Headphones">
+
+                <h3>Headphones</h3>
+
+                <p class="price">₹2,999</p>
+
+                <button class="addCartBtn">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800"
+                alt="Watch">
+
+                <h3>Smart Watch</h3>
+
+                <p class="price">₹4,999</p>
+
+                <button class="addCartBtn">
+                    Add to Cart
+                </button>
+            </div>
+            <!-- Product 5 -->
+<div class="product-card">
+   <img src="https://images.pexels.com/photos/90946/pexels-photo-90946.jpeg"
+alt="Camera">
+
+    <h3>DSLR Camera</h3>
+
+    <p class="price">₹39,999</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+<!-- Product 6 -->
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800"
+    alt="Shoes">
+
+    <h3>Running Shoes</h3>
+
+    <p class="price">₹3,499</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+<!-- Product 7 -->
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=800"
+    alt="Tshirt">
+
+    <h3>Men T-Shirt</h3>
+
+    <p class="price">₹799</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+<!-- Product 8 -->
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=800"
+    alt="Bag">
+
+    <h3>Travel Backpack</h3>
+
+    <p class="price">₹1,999</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+<!-- Product 9 -->
+<div class="product-card">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800"
+    alt="Keyboard">
+
+    <h3>Gaming Keyboard</h3>
+
+    <p class="price">₹2,499</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+<!-- Product 10 -->
+<div class="product-card">
+    <img src="https://images.pexels.com/photos/1334597/pexels-photo-1334597.jpeg"
+     alt="Tablet">
+    <h3>Android Tablet</h3>
+
+    <p class="price">₹18,999</p>
+
+    <button class="addCartBtn">
+        Add to Cart
+    </button>
+</div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Amazon Website Clone Project | Shivansh Srivastava. All rights reserved. | Built with ❤️ using Javascript</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
